@@ -83,8 +83,8 @@ Each README says how the numbers were measured and where the project falls short
 # 📊 Most Used Languages
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=hruthik29&layout=compact&langs_count=4&hide=html,css,jupyter%20notebook,astro&hide_title=true&card_width=420&theme=tokyonight">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hruthik29&layout=compact&langs_count=4&hide=html,css,jupyter%20notebook,astro&hide_title=true&card_width=420&theme=default" alt="Most used languages: Python, TypeScript, JavaScript and Java">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=hruthik29&layout=compact&langs_count=4&hide=html%2Ccss%2Cjupyter%20notebook%2Castro&hide_title=true&card_width=420&theme=tokyonight">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hruthik29&layout=compact&langs_count=4&hide=html%2Ccss%2Cjupyter%20notebook%2Castro&hide_title=true&card_width=420&theme=default" alt="Most used languages: Python, TypeScript, JavaScript and Java">
 </picture>
 
 # 💼 Experience
@@ -102,7 +102,4 @@ Built an AI assistant that explains code to more than 40 engineers, and automate
 
 ### ✍️ Random Dev Quote
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=default" alt="A random quote about programming">
-</picture>
+![A random quote about programming](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
