@@ -16,7 +16,7 @@ I'm a software engineer in Charlotte, finishing a master's in computer science a
 <p><a href="https://hruthik29.github.io/webgpu-llm-compiler/">Try it</a> · <a href="https://github.com/hruthik29/webgpu-llm-compiler">Code</a> · TypeScript, WebGPU</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/hruthik29/invoice-matching"><img src="img/invoice-matching.png" alt="An invoice that bills for 24 boxes when 18 arrived, so you owe $640.07 and not $721.15"></a>
+<a href="https://github.com/hruthik29/invoice-matching"><img src="img/invoice-review.png" alt="An invoice that bills for 24 boxes when 18 arrived, so you owe $640.07 and not $721.15"></a>
 <h3>Invoice Matching</h3>
 <p>Reads a supplier's invoice, compares it with what was ordered and delivered, and shows what you really owe. AI finds the values, plain code checks them, and a person approves.</p>
 <p><a href="https://github.com/hruthik29/invoice-matching">Code</a> · Python, FastAPI, Postgres, React</p>
