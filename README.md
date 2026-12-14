@@ -16,7 +16,7 @@
 # 🎯 What I Do
 
 ### 🤖 AI engineering
-- **Agents and tools:** an [agent that waits for approval](https://github.com/hruthik29/approval-coding-agent) before every action, and a [guard](https://github.com/hruthik29/mcp-tool-lock) for the tools agents use over MCP
+- **Agents and tools:** an [agent that waits for approval](https://github.com/hruthik29/approval-coding-agent) before it changes a file or runs a command, and a [guard](https://github.com/hruthik29/mcp-tool-lock) for the tools agents use over MCP
 - **Retrieval (RAG):** [search by keyword and by meaning with checked citations](https://github.com/hruthik29/cited-rag), and at SS&C an assistant that searched more than 25 code repositories for over 40 engineers
 - **Evaluation:** telling a [real quality drop from bad luck](https://github.com/hruthik29/eval-regression-check), and catching [agents that fail silently](https://github.com/hruthik29/silent-agent-failures)
 - **Models:** a [compiler that makes language models run faster on a GPU](https://github.com/hruthik29/webgpu-llm-compiler), a graph neural network in PyTorch, and [demand forecasting](https://github.com/hruthik29/nyc-taxi-forecast) with LightGBM and MLflow
@@ -24,8 +24,8 @@
 ### ⚙️ Software engineering
 - **Correct under pressure:** [billing that stays exact](https://github.com/hruthik29/usage-billing) when events arrive late, twice or at the same moment
 - **Performance:** made fee calculations 27% faster at SS&C by profiling and tuning MySQL and PostgreSQL queries
-- **Streaming data:** Kafka and Spark feeding [live forecasts](https://github.com/hruthik29/nyc-taxi-forecast) for 263 city zones
-- **Testing:** automated tests on every project, run on each push
+- **Streaming data:** Kafka and Spark feeding [next-hour taxi forecasts](https://github.com/hruthik29/nyc-taxi-forecast) for 263 New York zones, on replayed trips
+- **Testing:** 12 projects here run their automated tests on every push
 
 ### 🖥️ Full stack
 - **Whole products:** [invoice checking](https://github.com/hruthik29/invoice-matching) in React, TypeScript, FastAPI and Postgres, with sign-in, roles, background jobs and an audit log
