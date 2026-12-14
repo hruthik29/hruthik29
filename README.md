@@ -3,7 +3,7 @@
 # 💫 About Me
 
 🔭 I'm building tools that check whether AI systems really work<br>
-🎓 Finishing a master's in computer science at UNC Charlotte<br>
+🎓 Completed a master's in computer science at UNC Charlotte<br>
 💼 Before that, I spent more than three years building financial software in Java at SS&C Technologies<br>
 👀 I'm looking for AI engineer, software engineer and full-stack roles<br>
 💬 Ask me about Java backends, testing AI agents, or making language models run faster on a GPU<br>
@@ -11,7 +11,7 @@
 
 ## 🌐 Find Me
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-1f3bd6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hruthik29.github.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/hruthik-narayan/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1f3bd6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hruthik29.github.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/hruthik-narayan/) [![Resume](https://img.shields.io/badge/Resume-ff3d8b?style=for-the-badge)](https://hruthik29.github.io/Hruthik-Narayan-Sarva-Resume.pdf)
 
 # 🎯 What I Do
 
@@ -111,7 +111,7 @@ Each README says how the numbers were measured and where the project falls short
 
 # 💼 Experience
 
-**Research Assistant, UNC Charlotte** · Started Sep 2025<br>
+**AI Research Engineer, UNC Charlotte** · Sep 2025 to Dec 2026<br>
 Built APIs that answer plain-language questions about datasets, and trained a graph neural network on storm drain networks with more than 200,000 segments. The banner above is drawn from that data, published as [DeepPipe](https://github.com/hruthik29/DeepPipe_Project).
 
 **Senior Software Engineer, SS&C Technologies** · Apr 2024 to Aug 2025<br>
