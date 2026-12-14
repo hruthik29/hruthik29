@@ -57,11 +57,14 @@ Each README says how the numbers were measured and where the project falls short
 
 ## Experience
 
-| | |
-|---|---|
-| **Research Assistant**, UNC Charlotte<br>Sep 2025 to now | Built APIs that answer plain-language questions about datasets, and trained a graph neural network on storm drain networks with more than 200,000 segments. The banner above is drawn from that data, published as [DeepPipe](https://github.com/hruthik29/DeepPipe_Project). |
-| **Senior Software Engineer**, SS&C Technologies<br>Apr 2024 to Aug 2025 | Built a Java and Spring Boot fee engine that handles more than 100,000 transactions a run, and made its calculations 27% faster. |
-| **Software Engineer**, SS&C Technologies<br>Mar 2022 to Mar 2024 | Built an AI assistant that explains code to more than 40 engineers, and automated over 100 regression tests. |
+**Research Assistant, UNC Charlotte** · Sep 2025 to now<br>
+Built APIs that answer plain-language questions about datasets, and trained a graph neural network on storm drain networks with more than 200,000 segments. The banner above is drawn from that data, published as [DeepPipe](https://github.com/hruthik29/DeepPipe_Project).
+
+**Senior Software Engineer, SS&C Technologies** · Apr 2024 to Aug 2025<br>
+Built a Java and Spring Boot fee engine that handles more than 100,000 transactions a run, and made its calculations 27% faster.
+
+**Software Engineer, SS&C Technologies** · Mar 2022 to Mar 2024<br>
+Built an AI assistant that explains code to more than 40 engineers, and automated over 100 regression tests.
 
 **Education:** M.S. Computer Science, UNC Charlotte, 2026. B.Tech. Computer Science and Engineering, Malla Reddy Engineering College, 2022.
 
