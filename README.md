@@ -16,20 +16,20 @@
 # 🎯 What I Do
 
 ### 🤖 AI engineering
-- **Agents and tools:** an [agent that waits for approval](https://github.com/hruthik29/approval-coding-agent) before it changes a file or runs a command, and a [guard](https://github.com/hruthik29/mcp-tool-lock) for the tools agents use over MCP
-- **Retrieval (RAG):** [search by keyword and by meaning with checked citations](https://github.com/hruthik29/cited-rag), and at SS&C an assistant that searched more than 25 code repositories for over 40 engineers
-- **Evaluation:** telling a [real quality drop from bad luck](https://github.com/hruthik29/eval-regression-check), and catching [agents that fail silently](https://github.com/hruthik29/silent-agent-failures)
-- **Models:** a [compiler that makes language models run faster on a GPU](https://github.com/hruthik29/webgpu-llm-compiler), a graph neural network in PyTorch, and [demand forecasting](https://github.com/hruthik29/nyc-taxi-forecast) with LightGBM and MLflow
+- **Agents and tools:** an [agent that waits for approval](https://github.com/hruthik29/ApprovalCodingAgent) before it changes a file or runs a command, and a [guard](https://github.com/hruthik29/MCPToolLock) for the tools agents use over MCP
+- **Retrieval (RAG):** [search by keyword and by meaning with checked citations](https://github.com/hruthik29/CitedRAG), and at SS&C an assistant that searched more than 25 code repositories for over 40 engineers
+- **Evaluation:** telling a [real quality drop from bad luck](https://github.com/hruthik29/EvalRegressionCheck), and catching [agents that fail silently](https://github.com/hruthik29/SilentAgentFailures)
+- **Models:** a [compiler that makes language models run faster on a GPU](https://github.com/hruthik29/WebGPUCompiler), a graph neural network in PyTorch, and [demand forecasting](https://github.com/hruthik29/NYCTaxiForecast) with LightGBM and MLflow
 
 ### ⚙️ Software engineering
-- **Correct under pressure:** [billing that stays exact](https://github.com/hruthik29/usage-billing) when events arrive late, twice or at the same moment
+- **Correct under pressure:** [billing that stays exact](https://github.com/hruthik29/UsageBilling) when events arrive late, twice or at the same moment
 - **Performance:** made fee calculations 27% faster at SS&C by profiling and tuning MySQL and PostgreSQL queries
-- **Streaming data:** Kafka and Spark feeding [next-hour taxi forecasts](https://github.com/hruthik29/nyc-taxi-forecast) for 263 New York zones, on replayed trips
+- **Streaming data:** Kafka and Spark feeding [next-hour taxi forecasts](https://github.com/hruthik29/NYCTaxiForecast) for 263 New York zones, on replayed trips
 - **Testing:** 12 projects here run their automated tests on every push
 
 ### 🖥️ Full stack
-- **Whole products:** [invoice checking](https://github.com/hruthik29/invoice-matching) in React, TypeScript, FastAPI and Postgres, with sign-in, roles, background jobs and an audit log
-- **Java and React:** [therapist matching](https://github.com/hruthik29/therapist-matching) with Spring Boot, a React front end and one Docker image
+- **Whole products:** [invoice checking](https://github.com/hruthik29/InvoiceMatching) in React, TypeScript, FastAPI and Postgres, with sign-in, roles, background jobs and an audit log
+- **Java and React:** [therapist matching](https://github.com/hruthik29/TherapistMatching) with Spring Boot, a React front end and one Docker image
 - **In production:** REST APIs and screens for an investment platform covering nine product types at SS&C
 
 # 🚀 Projects
@@ -37,30 +37,30 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://hruthik29.github.io/webgpu-llm-compiler/"><img src="img/webgpu-llm-compiler.png" alt="Speed on one GPU: 117 tokens a second with one kernel per operation, 836 with the version the search found"></a>
+<a href="https://hruthik29.github.io/WebGPUCompiler/"><img src="img/webgpu-llm-compiler.png" alt="Speed on one GPU: 117 tokens a second with one kernel per operation, 836 with the version the search found"></a>
 <h3>WebGPU LLM Compiler</h3>
 <p>Turns a language model into GPU code, then tries hundreds of versions on your graphics card and keeps the fastest. <b>3.3 to 7.1 times faster</b> than one simple kernel per operation.</p>
-<p><a href="https://hruthik29.github.io/webgpu-llm-compiler/">Try it</a> · <a href="https://github.com/hruthik29/webgpu-llm-compiler">Code</a> · TypeScript, WebGPU</p>
+<p><a href="https://hruthik29.github.io/WebGPUCompiler/">Try it</a> · <a href="https://github.com/hruthik29/WebGPUCompiler">Code</a> · TypeScript, WebGPU</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/hruthik29/invoice-matching"><img src="img/invoice-review.png" alt="An invoice that bills for 24 boxes when 18 arrived, so you owe $640.07 and not $721.15"></a>
+<a href="https://github.com/hruthik29/InvoiceMatching"><img src="img/invoice-review.png" alt="An invoice that bills for 24 boxes when 18 arrived, so you owe $640.07 and not $721.15"></a>
 <h3>Invoice Matching</h3>
 <p>Reads a supplier's invoice, compares it with what was ordered and delivered, and shows what you really owe. AI finds the values, plain code checks them, and a person approves.</p>
-<p><a href="https://github.com/hruthik29/invoice-matching">Code</a> · Python, FastAPI, Postgres, React</p>
+<p><a href="https://github.com/hruthik29/InvoiceMatching">Code</a> · Python, FastAPI, Postgres, React</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://hruthik29.github.io/outage-root-cause/"><img src="img/outage-root-cause.png" alt="Four services during an outage, with checkoutservice marked as the one that broke"></a>
+<a href="https://hruthik29.github.io/OutageRootCause/"><img src="img/outage-root-cause.png" alt="Four services during an outage, with checkoutservice marked as the one that broke"></a>
 <h3>Outage Root Cause</h3>
 <p>When one service breaks, its neighbours spike too. This finds the one that really broke: <b>93% right first time</b> on 270 recorded outages it hadn't seen, against 76% for blaming the biggest spike.</p>
-<p><a href="https://hruthik29.github.io/outage-root-cause/">Try it</a> · <a href="https://github.com/hruthik29/outage-root-cause">Code</a> · Python</p>
+<p><a href="https://hruthik29.github.io/OutageRootCause/">Try it</a> · <a href="https://github.com/hruthik29/OutageRootCause">Code</a> · Python</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://hruthik29.github.io/voice-agent-timing/"><img src="img/voice-agent-timing.png" alt="A phone call timeline with the moments where the voice agent interrupted or replied late"></a>
+<a href="https://hruthik29.github.io/VoiceAgentTiming/"><img src="img/voice-agent-timing.png" alt="A phone call timeline with the moments where the voice agent interrupted or replied late"></a>
 <h3>Voice Agent Timing</h3>
 <p>Listens to a call and marks where the voice agent interrupts, replies late or won't stop talking. On clean lines, reply times are typically within <b>9 ms</b>.</p>
-<p><a href="https://hruthik29.github.io/voice-agent-timing/">Try it</a> · <a href="https://github.com/hruthik29/voice-agent-timing">Code</a> · TypeScript</p>
+<p><a href="https://hruthik29.github.io/VoiceAgentTiming/">Try it</a> · <a href="https://github.com/hruthik29/VoiceAgentTiming">Code</a> · TypeScript</p>
 </td>
 </tr>
 </table>
@@ -71,16 +71,16 @@ Each README says how the numbers were measured and where the project falls short
 
 | Project | What it does | Built with |
 |---|---|---|
-| [Usage Billing](https://github.com/hruthik29/usage-billing) · [demo](https://hruthik29.github.io/usage-billing/) | Bills that stay right when usage data is late or repeated | Java, Spring Boot, Postgres |
-| [Silent Agent Failures](https://github.com/hruthik29/silent-agent-failures) · [demo](https://hruthik29.github.io/silent-agent-failures/) | Finds AI agent runs that failed without saying so | Python |
-| [Eval Regression Check](https://github.com/hruthik29/eval-regression-check) · [demo](https://hruthik29.github.io/eval-regression-check/) | Tells a real drop in an AI test score from bad luck | TypeScript |
-| [MCP Tool Lock](https://github.com/hruthik29/mcp-tool-lock) · [demo](https://hruthik29.github.io/mcp-tool-lock/) | Blocks AI agent tools that change after you approve them | TypeScript |
-| [NYC Taxi Forecast](https://github.com/hruthik29/nyc-taxi-forecast) | Predicts taxi demand across New York for the next hour | Kafka, Spark, LightGBM |
-| [Approval Coding Agent](https://github.com/hruthik29/approval-coding-agent) | A coding agent that can't act until you approve that exact change | Python, SQLite |
-| [Cited RAG](https://github.com/hruthik29/cited-rag) | Answers from your documents, or not at all without a source | Python, FastAPI |
-| [Therapist Matching](https://github.com/hruthik29/therapist-matching) | Matches with a score you can check, on fictional data | Java, Postgres, React |
+| [Usage Billing](https://github.com/hruthik29/UsageBilling) · [demo](https://hruthik29.github.io/UsageBilling/) | Bills that stay right when usage data is late or repeated | Java, Spring Boot, Postgres |
+| [Silent Agent Failures](https://github.com/hruthik29/SilentAgentFailures) · [demo](https://hruthik29.github.io/SilentAgentFailures/) | Finds AI agent runs that failed without saying so | Python |
+| [Eval Regression Check](https://github.com/hruthik29/EvalRegressionCheck) · [demo](https://hruthik29.github.io/EvalRegressionCheck/) | Tells a real drop in an AI test score from bad luck | TypeScript |
+| [MCP Tool Lock](https://github.com/hruthik29/MCPToolLock) · [demo](https://hruthik29.github.io/MCPToolLock/) | Blocks AI agent tools that change after you approve them | TypeScript |
+| [NYC Taxi Forecast](https://github.com/hruthik29/NYCTaxiForecast) | Predicts taxi demand across New York for the next hour | Kafka, Spark, LightGBM |
+| [Approval Coding Agent](https://github.com/hruthik29/ApprovalCodingAgent) | A coding agent that can't act until you approve that exact change | Python, SQLite |
+| [Cited RAG](https://github.com/hruthik29/CitedRAG) | Answers from your documents, or not at all without a source | Python, FastAPI |
+| [Therapist Matching](https://github.com/hruthik29/TherapistMatching) | Matches with a score you can check, on fictional data | Java, Postgres, React |
 
-**With a team:** [GEM-X Motion Service](https://github.com/hruthik29/gemx_service) turns a video into a moving 3D skeleton ([demo](https://huggingface.co/spaces/jyomasina/gemx-motion-service)), and [Dental Demand Platform](https://github.com/hruthik29/AI-Powered-Dental-Demand-Platform) ranks US counties by dental care need ([demo](https://dentaldemandplatformteam19.streamlit.app)).
+**With a team:** [GEM-X Motion Service](https://github.com/hruthik29/GemX) turns a video into a moving 3D skeleton ([demo](https://huggingface.co/spaces/jyomasina/gemx-motion-service)), and [Dental Demand Platform](https://github.com/hruthik29/DentalDemand) ranks US counties by dental care need ([demo](https://dentaldemandplatformteam19.streamlit.app)).
 
 # 💻 Tech Stack
 
@@ -112,7 +112,7 @@ Each README says how the numbers were measured and where the project falls short
 # 💼 Experience
 
 **AI Research Engineer, UNC Charlotte** · Sep 2025 to Dec 2026<br>
-Built APIs that answer plain-language questions about datasets, and trained a graph neural network on storm drain networks with more than 200,000 segments. The banner above is drawn from that data, published as [DeepPipe](https://github.com/hruthik29/DeepPipe_Project).
+Built APIs that answer plain-language questions about datasets, and trained a graph neural network on storm drain networks with more than 200,000 segments. The banner above is drawn from that data, published as [DeepPipe](https://github.com/hruthik29/DeepPipe).
 
 **Senior Software Engineer, SS&C Technologies** · Apr 2024 to Aug 2025<br>
 Built a Java and Spring Boot fee engine that handles more than 100,000 transactions a run, and made its calculations 27% faster.
