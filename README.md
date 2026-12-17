@@ -25,7 +25,8 @@
 - **Correct under pressure:** [billing that stays exact](https://github.com/hruthik29/UsageBilling) when events arrive late, twice or at the same moment
 - **Performance:** made fee calculations 27% faster at SS&C by profiling and tuning MySQL and PostgreSQL queries
 - **Streaming data:** Kafka and Spark feeding [next-hour taxi forecasts](https://github.com/hruthik29/NYCTaxiForecast) for 263 New York zones, on replayed trips
-- **Testing:** 12 projects here run their automated tests on every push
+- **Planning:** [scheduling robot arms in a cell therapy lab](https://github.com/hruthik29/LabRobotScheduler) with OR-Tools CP-SAT, and replanning when an instrument breaks
+- **Testing:** 13 projects here run their automated tests on every push
 
 ### 🖥️ Full stack
 - **Whole products:** [invoice checking](https://github.com/hruthik29/InvoiceMatching) in React, TypeScript, FastAPI and Postgres, with sign-in, roles, background jobs and an audit log
@@ -71,6 +72,7 @@ Each README says how the numbers were measured and where the project falls short
 
 | Project | What it does | Built with |
 |---|---|---|
+| [Lab Robot Scheduler](https://github.com/hruthik29/LabRobotScheduler) · [demo](https://hruthik29.github.io/LabRobotScheduler/) | Plans robot arms moving living cells between lab instruments, and replans when one breaks | Python, OR-Tools |
 | [Usage Billing](https://github.com/hruthik29/UsageBilling) · [demo](https://hruthik29.github.io/UsageBilling/) | Bills that stay right when usage data is late or repeated | Java, Spring Boot, Postgres |
 | [Silent Agent Failures](https://github.com/hruthik29/SilentAgentFailures) · [demo](https://hruthik29.github.io/SilentAgentFailures/) | Finds AI agent runs that failed without saying so | Python |
 | [Eval Regression Check](https://github.com/hruthik29/EvalRegressionCheck) · [demo](https://hruthik29.github.io/EvalRegressionCheck/) | Tells a real drop in an AI test score from bad luck | TypeScript |
